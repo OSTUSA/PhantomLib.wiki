@@ -7,7 +7,7 @@ Ultimate control is an entry that handles
 * pre defined entry types (Password & ClearContents)
 
 ## Bindable Properties
-###Control
+### Control
 TextProperty 
 PlaceholderProperty 
 PlaceholderColorProperty 
@@ -21,7 +21,7 @@ FloatingPlaceholderFontSizeProperty
 FloatingPlaceholderLeftMarginProperty
 TitleFontSizeProperty
 TitleLeftMarginProperty
-###Entry
+### Entry
 ImageButtonProperty 
 ShowErrorProperty 
 IsRoundedEntryProperty 
