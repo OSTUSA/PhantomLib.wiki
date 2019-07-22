@@ -12,6 +12,7 @@ Ultimate control is an entry that handles
 * Placeholder 
 * PlaceholderColor 
 * TextColor 
+
 //floating properties
 * IsFloating
 * FloatingSpace
@@ -20,6 +21,7 @@ Ultimate control is an entry that handles
 * FloatingPlaceholderLeftMargin
 * TitleFontSize
 * TitleLeftMargin
+
 **Entry**
 * ImageButton 
 * ShowError 
