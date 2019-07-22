@@ -6,34 +6,33 @@ Ultimate control is an entry that handles
 * Error state
 * pre defined entry types (Password & ClearContents)
 
-## Bindable Properties
-### Control
-TextProperty 
-PlaceholderProperty 
-PlaceholderColorProperty 
-TextColorProperty 
+### Bindable Properties
+**Control**
+* Text 
+* Placeholder 
+* PlaceholderColor 
+* TextColor 
 //floating properties
-IsFloatingProperty
-FloatingSpaceProperty
-FloatingTextEaseProperty
-
-FloatingPlaceholderFontSizeProperty
-FloatingPlaceholderLeftMarginProperty
-TitleFontSizeProperty
-TitleLeftMarginProperty
-### Entry
-ImageButtonProperty 
-ShowErrorProperty 
-IsRoundedEntryProperty 
-ThicknessPaddingProperty 
-ReturnButtonProperty 
-NextViewProperty 
-EntryIsFocusedProperty 
-UseKeyboardPlaceholderProperty 
-ErrorColorProperty 
-FocusedBorderColorProperty 
-FocusedBackgroundColorProperty 
-ImageSourceProperty 
-ErrorImageSourceProperty 
-HidePasswordImageSourceProperty 
-AlwaysShowImageProperty
+* IsFloating
+* FloatingSpace
+* FloatingTextEase
+* FloatingPlaceholderFontSize
+* FloatingPlaceholderLeftMargin
+* TitleFontSize
+* TitleLeftMargin
+**Entry**
+* ImageButton 
+* ShowError 
+* IsRoundedEntry 
+* ThicknessPadding 
+* ReturnButton 
+* NextView 
+* EntryIsFocused 
+* UseKeyboardPlaceholder 
+* ErrorColor 
+* FocusedBorderColor 
+* FocusedBackgroundColor 
+* ImageSource 
+* ErrorImageSource 
+* HidePasswordImageSource 
+* AlwaysShowImage
