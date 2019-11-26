@@ -26,6 +26,17 @@ The bindable properties include:
 # FloatingLabel Control
 The floating label pattern started on web pages and made its way to mobile apps over time. When the screen is first rendered, the placeholder is shown on the entry as it would with a regular entry control. In Xaml, an `UltimateEntry` is linked to the `FloatingLabel` via an attached property. When the `UltimateEntry` gets focus, the placeholder text will resize to a smaller font and animate up to make room for the text that the user enters. This way, if the user forgets which field they are filling out, the placeholder is still visible. If the user doesn't enter any text and the `UltimateEntry` loses focus, the placeholder will animate downward to its original position and the font change to its original size. 
 
+## Bindable Properties
+* PlaceholderColorProperty - Allows you to set the color of the placeholder text.
+* PlaceholderTextProperty - The text of the placeholder.
+* FocusedBackgroundColor - The background color to be used when the control has focus.
+* UnfocusedBackgroundColor - The background color to be used when the control does not have focus.
+* IsFloating - When set to true, it adds vertical space for the floating label to float into.
+* FloatingPlaceholderFontSize - The font size that the placeholder will have when it is floating.
+* FloatingTextEaseProperty - The easing to be used when the placeholder animates.
+* FloatingSpace - The amount of vertical space allocated to the placeholder when it is floating.
+
+
 ## Example 1: `FloatingLabel` with a material design underline.
     <Style x:Key="MaterialEntry" TargetType="controls:UltimateEntry">
                 <Setter Property="Grid.Row" Value="1" />
