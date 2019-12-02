@@ -21,7 +21,7 @@ The bindable properties include:
 * HidePasswordImageSource - Used to specify an image to show when the password is hidden.
 * AlwaysShowImage - Used to specify if the image should only be shown when editing or always. 
 * EntryFocusChanged - EventHandler that is fired when the focus changes. This is mostly used to determine if the floating label should float or be shown as a placeholder.
-
+◊
 ----
 # FloatingLabel Control
 The floating label pattern started on web pages and made its way to mobile apps over time. When the screen is first rendered, the placeholder is shown on the entry as it would with a regular entry control. In Xaml, an `UltimateEntry` is linked to the `FloatingLabel` via an attached property. When the `UltimateEntry` gets focus, the placeholder text will resize to a smaller font and animate up to make room for the text that the user enters. This way, if the user forgets which field they are filling out, the placeholder is still visible. If the user doesn't enter any text and the `UltimateEntry` loses focus, the placeholder will animate downward to its original position and the font change to its original size. 
@@ -44,13 +44,14 @@ The floating label pattern started on web pages and made its way to mobile apps 
                 <Setter Property="ReturnButton" Value="Next" />
                 <Setter Property="PlaceholderColor" Value="{DynamicResource SecondaryFontColor}" />
             </Style>
-    <controls:FloatingLabel x:Name="UsernameFloatingLabel" PlaceholderText="Username" Style="{StaticResource FloatingLabel}">
+    <controls:FloatingLabel x:Name="UsernameFloatingLabel" PlaceholderText="Username" Style="{StaticResource FloatingLabel}"
+                controls:FloatingLabel.AttachedEntry="{x:Reference FloatingUsername}">
         <controls:UltimateEntry x:Name="FloatingUsername" 
-                                                    Style="{StaticResource MaterialEntry}"
-                                                    controls:FloatingLabel.AttachedEntry="{x:Reference UsernameFloatingLabel}"
-                                                    ImageButton="ClearContents"
-                                                    ImageSource="icon_close_black"
-                                                    NextView="{x:Reference FloatingPasswordEntry}" />
+                            Style="{StaticResource MaterialEntry}"
+                            ImageButton="ClearContents"
+                            ImageSource="icon_close_black"
+                            NextView="{x:Reference FloatingPasswordEntry}"
+                            TextChanged="UltimateEntry_TextChanged" />
     </controls:FloatingLabel>
     
 > 
