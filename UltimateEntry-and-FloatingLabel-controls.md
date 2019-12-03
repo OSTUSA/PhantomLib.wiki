@@ -1,4 +1,4 @@
-# Ultimate Control
+# Ultimate Entry
 
 The `UltimateEntry` control is a subclass of `Entry`. It has custom renderers for iOS and Android to accomplish some of its features. It allows you to embed images on the right side for things like clearing the text and showing/hiding passwords. It allows you to specify the text in the bottom right of the keyboard (next, done, search) and allows you to specify which control should get focus when the user presses next. 
 
